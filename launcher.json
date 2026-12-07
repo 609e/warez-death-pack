@@ -1,0 +1,12 @@
+{
+  "backend": "https://warezdeath-api.aquenogameryt14.workers.dev",
+  "server": "warezdeath.doomcraft.xyz",
+  "discord": "https://discord.com/channels/1544606380722495529",
+  "maintenance": "",
+  "news": [
+    {
+      "title": "Bienvenido a WAREZ DEATH",
+      "text": "Revisa la pestaña Eventos para ver lo próximo de la serie."
+    }
+  ]
+}
