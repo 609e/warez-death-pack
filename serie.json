@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08T07:06:07Z",
+  "date": "2026-12-08T07:55:04Z",
   "files": [
     {
       "path": "mods/BagOfHolding-v21.1.2-1.21.1-Fabric.jar",
@@ -392,6 +392,6 @@
       "size": 1131265
     }
   ],
-  "notes": "Boton de actualizar el pack",
-  "version": 5
+  "notes": "Clave secreta para cuentas del dueno",
+  "version": 6
 }
