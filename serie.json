@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08T06:26:43Z",
+  "date": "2026-12-08T06:56:50Z",
   "files": [
     {
       "path": "mods/BagOfHolding-v21.1.2-1.21.1-Fabric.jar",
@@ -348,8 +348,8 @@
     },
     {
       "path": "mods/venta-1.0.0.jar",
-      "sha256": "4ef5f19edb43b6a952c9d4c19de367a3e0937c88c677349845aefd4e1fa0d26a",
-      "size": 206179
+      "sha256": "9f76cb01a940d071294377c56a93498f3c0f90a73de227347816ef368178c089",
+      "size": 181273
     },
     {
       "path": "mods/voicechat-fabric-1.21.1-2.6.22 (1).jar",
@@ -368,8 +368,8 @@
     },
     {
       "path": "mods/warezdeath_title-1.0.0.jar",
-      "sha256": "48fe91e4a176697f0582013956fa51bf17374ee91b1fec77162800e49148a8a4",
-      "size": 1015542
+      "sha256": "a3d6a423782799b41a7bb6faee9f3a60826e390ed9abad69e175aa9e1cd6d979",
+      "size": 1952941
     },
     {
       "path": "mods/winterly-0.11.2+1.21.jar",
@@ -393,5 +393,5 @@
     }
   ],
   "notes": "Icono nuevo y arreglo de CustomSkinLoader",
-  "version": 3
+  "version": 4
 }
