@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08T05:42:35Z",
+  "date": "2026-12-08T06:26:43Z",
   "files": [
     {
       "path": "mods/BagOfHolding-v21.1.2-1.21.1-Fabric.jar",
@@ -392,6 +392,6 @@
       "size": 1131265
     }
   ],
-  "notes": "Marca RealClient, intro nueva y servidor sin RCON",
-  "version": 2
+  "notes": "Icono nuevo y arreglo de CustomSkinLoader",
+  "version": 3
 }
