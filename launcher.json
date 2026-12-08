@@ -1,12 +1,15 @@
 {
   "backend": "https://warezdeath-api.aquenogameryt14.workers.dev",
-  "server": "warezdeath.doomcraft.xyz",
   "discord": "https://discord.com/channels/1544606380722495529",
+  "launcherSha256": "9b39695d84e9c94283708a0d4c79316d26149ad0f7346d3604063e15fda58b35",
+  "launcherUrl": "https://github.com/609e/warez-death-pack/releases/download/serie-archivos/WarezDeath-2.1.0.exe",
+  "launcherVersion": "2.1.0",
   "maintenance": "",
   "news": [
     {
-      "title": "Bienvenido a WAREZ DEATH",
-      "text": "Revisa la pestaña Eventos para ver lo próximo de la serie."
+      "text": "Revisa la pestaña Eventos para ver lo próximo de la serie.",
+      "title": "Bienvenido a WAREZ DEATH"
     }
-  ]
+  ],
+  "server": "warezdeath.doomcraft.xyz"
 }
