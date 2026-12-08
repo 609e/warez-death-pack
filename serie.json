@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08T06:56:50Z",
+  "date": "2026-12-08T07:06:07Z",
   "files": [
     {
       "path": "mods/BagOfHolding-v21.1.2-1.21.1-Fabric.jar",
@@ -392,6 +392,6 @@
       "size": 1131265
     }
   ],
-  "notes": "Icono nuevo y arreglo de CustomSkinLoader",
-  "version": 4
+  "notes": "Boton de actualizar el pack",
+  "version": 5
 }
