@@ -1,9 +1,9 @@
 {
   "backend": "https://warezdeath-api.aquenogameryt14.workers.dev",
   "discord": "https://discord.gg/zaaFjhZeSs",
-  "launcherSha256": "20ebb35bc70bffd82354094e761ed64e5b983b91cd2ac286c6494ac78177c9e5",
-  "launcherUrl": "https://github.com/609e/warez-death-pack/releases/download/serie-archivos/WarezDeath-2.2.0.exe",
-  "launcherVersion": "2.2.0",
+  "launcherSha256": "eedec38b0c70e5f59fbf600ee78b14449c459219a38fb40927500ef7703a1fa3",
+  "launcherUrl": "https://github.com/609e/warez-death-pack/releases/download/serie-archivos/WarezDeath-2.2.1.exe",
+  "launcherVersion": "2.2.1",
   "maintenance": "",
   "news": [
     {
