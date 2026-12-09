@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09T03:08:25Z",
+  "date": "2026-12-09T04:54:56Z",
   "files": [
     {
       "path": "mods/BagOfHolding-v21.1.2-1.21.1-Fabric.jar",
@@ -397,6 +397,6 @@
       "size": 1131265
     }
   ],
-  "notes": "Mods de FPS, menu Boost F7 y modo maximo rendimiento",
-  "version": 7
+  "notes": "Arreglo del inicio de sesion en el servidor",
+  "version": 8
 }
