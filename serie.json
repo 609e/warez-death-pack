@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08T07:55:04Z",
+  "date": "2026-12-09T03:08:25Z",
   "files": [
     {
       "path": "mods/BagOfHolding-v21.1.2-1.21.1-Fabric.jar",
@@ -367,6 +367,11 @@
       "size": 43468975
     },
     {
+      "path": "mods/warezdeath_boost-1.0.0.jar",
+      "sha256": "2c59b78dccf9e69988e8c130bb300fa3c68dd3c758fe8fa91302083b2a762219",
+      "size": 8892
+    },
+    {
       "path": "mods/warezdeath_title-1.0.0.jar",
       "sha256": "a3d6a423782799b41a7bb6faee9f3a60826e390ed9abad69e175aa9e1cd6d979",
       "size": 1952941
@@ -392,6 +397,6 @@
       "size": 1131265
     }
   ],
-  "notes": "Clave secreta para cuentas del dueno",
-  "version": 6
+  "notes": "Mods de FPS, menu Boost F7 y modo maximo rendimiento",
+  "version": 7
 }
