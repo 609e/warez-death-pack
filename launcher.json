@@ -1,10 +1,10 @@
 {
   "backend": "https://warezdeath-api.aquenogameryt14.workers.dev",
   "discord": "https://discord.gg/zaaFjhZeSs",
-  "launcherSha256": "eedec38b0c70e5f59fbf600ee78b14449c459219a38fb40927500ef7703a1fa3",
-  "launcherUrl": "https://github.com/609e/warez-death-pack/releases/download/serie-archivos/WarezDeath-2.2.1.exe",
-  "launcherVersion": "2.2.1",
-  "maintenance": "",
+  "launcherSha256": "a7d1af245622d712509106ad2d84fbbf6eebb04aadb4d313f05efc9b59177865",
+  "launcherUrl": "https://github.com/609e/warez-death-pack/releases/download/serie-archivos/WarezDeath-2.3.0.exe",
+  "launcherVersion": "2.3.0",
+  "maintenance": "WAREZ DEATH termino. Proximamente WAREZ DEATH 2.",
   "news": [
     {
       "text": "Revisa la pestaña Eventos para ver lo próximo de la serie.",
